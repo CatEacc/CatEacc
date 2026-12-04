@@ -17,11 +17,11 @@
 
 | 项目 | 定位与核心特性 | 状态 |
 | :--- | :--- | :---: |
-| **[vps-xray-runbook](https://github.com/CatEacc/vps-xray-runbook)** | Xray 生产级一键脚本与底层内核调优：`setup.sh`（3x-ui 面板版）& `pure.sh`（~25MB 无面板纯 JSON 版），支持同端口批量多客户、SOCKS5/HTTP 住宅代理按用户分流、`REALITY SNI` 四重体检、CF 实测优选出码与封 TCP 25（[纯小白图文保姆教程](https://github.com/CatEacc/vps-xray-runbook/blob/main/BEGINNER_GUIDE.md)） | 已发布 |
-| **[vps-singbox-runbook](https://github.com/CatEacc/vps-singbox-runbook)** | sing-box 零弃用语法无面板极简一键脚本（~20MB 内存）：支持同端口批量多客户、SOCKS5/HTTP 住宅代理按用户分流、`REALITY` / CF 实测优选出码 / 单进程 Hy2 直通家宽与 SNI 四重体检 | 已发布 |
+| **[vps-xray-runbook](https://github.com/CatEacc/vps-xray-runbook)** | Xray 生产级一键脚本与底层内核调优：`setup.sh`（3x-ui v3.12 面板版）& `pure.sh`（~25MB 无面板纯 JSON + 无交互一行模式），支持同端口多客户、住宅代理分流、每日 REALITY SNI 巡检看板、Argo 救活、WARP 免费解锁、自有域名 ACME HTTPS 订阅与封 TCP 25（[纯小白图文保姆教程](https://github.com/CatEacc/vps-xray-runbook/blob/main/BEGINNER_GUIDE.md)） | 已发布 |
+| **[vps-singbox-runbook](https://github.com/CatEacc/vps-singbox-runbook)** | sing-box v1.14.7 零弃用语法无面板极简一键脚本（~20MB 内存，支持无交互一行模式）：同端口多客户、住宅代理分流、REALITY / CF 优选 / Hy2 火蜥蜴混淆、Argo 救活、WARP 解锁与自有域名 HTTPS 订阅（[256M NAT 图文教程](https://github.com/CatEacc/vps-singbox-runbook/blob/main/BEGINNER_GUIDE.md)） | 已发布 |
 | **[vps-ip-check](https://github.com/CatEacc/vps-ip-check)** | 多库客观出口体检（IPinfo/IP2Location/RDAP/DoH PTR）、中转 VPS（3x-ui / Xray / sing-box）漏流审计、Claude OTLP/Datadog 遥测审计与旧号缓存备份清理、多端防漏规则生成（含 Windows PowerShell 版） | 已发布 |
 | **[vps-clash-runbook](https://github.com/CatEacc/vps-clash-runbook)** | Mihomo / Clash Verge Rev 零泄露 Fake-IP DNS 配置、官方 `mrs` 规则集、`clash.sh` 一键生成与 `override.js` 链式家宽分流覆写 | 已发布 |
-| **[vps-linux-tuning](https://github.com/CatEacc/vps-linux-tuning)** | 纯 Linux 底层内核与内存调优一键脚本：BBR + fq 自动开启、512M 防 OOM 分档缓冲、Journald 限容、默认封出站 TCP 25、独立 REALITY SNI 体检 / 禁用 BT / Argo 救活子脚本与一键无损回滚 | 已发布 |
+| **[vps-linux-tuning](https://github.com/CatEacc/vps-linux-tuning)** | 纯 Linux 底层内核与内存调优一键脚本：BBR + fq 自动开启、512M 防 OOM 分档缓冲、Journald 限容、默认封出站 TCP 25、独立 REALITY SNI 体检 / 禁用 BT 子脚本与一键无损回滚 | 已发布 |
 
 ---
 
