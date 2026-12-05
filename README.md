@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./header_banner.svg" alt="CatEacc Banner" width="100%" />
+</p>
+
 <p align="left">
   <img src="https://komarev.com/ghpvc/?username=CatEacc&label=Profile%20views&color=0e75b6&style=flat-square" alt="Profile views" />
   <a href="https://t.me/CatCryptoMaster"><img src="https://img.shields.io/badge/Telegram-%E9%A2%91%E9%81%93-26A5E4?style=flat-square&logo=telegram" alt="TG Channel" /></a>
