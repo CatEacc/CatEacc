@@ -1,0 +1,34 @@
+name: Update GitHub Stats Card
+
+on:
+  schedule:
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-stats:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Generate stats_card.svg
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_USERNAME: CatEacc
+          OUTPUT_PATH: stats_card.svg
+        run: python3 generate_stats_card.py
+
+      - name: Commit updated stats card
+        run: |
+          if git diff --quiet stats_card.svg; then
+            echo "No stats change."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add stats_card.svg
+          git commit -m "chore: auto-update GitHub stats card"
+          git push
