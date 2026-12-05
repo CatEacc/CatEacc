@@ -122,7 +122,7 @@ def render_svg(stars: int, commits: int, prs: int, issues: int) -> str:
     <rect width="580" height="215" fill="#05070b" />
     <rect width="580" height="215" fill="url(#ambient-glow)" />
 
-    <image href="data:image/webp;base64,{BG_WEBP_B64}" x="382" y="0" width="198" height="233" preserveAspectRatio="xMidYMin slice" opacity="0.95" />
+    <image href="data:image/webp;base64,{BG_WEBP_B64}" x="382" y="0" width="198" height="233" preserveAspectRatio="xMidYMin slice" opacity="0.72" />
     <rect x="355" y="0" width="110" height="215" fill="url(#left-fade)" />
 
     <text x="28" y="42" fill="#f8fafc" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Microsoft YaHei', sans-serif" font-size="18.5" font-weight="700" letter-spacing="0.2">猫e/acc's GitHub Stats</text>
