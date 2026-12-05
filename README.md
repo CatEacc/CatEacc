@@ -33,5 +33,5 @@
 ---
 
 <p align="left">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=CatEacc&show_icons=true&include_all_commits=true&hide=contribs&hide_border=true&border_radius=12&bg_color=35,00bbf9,9b5de5,f15bb5,ff9f1c&title_color=ffffff&icon_color=ffffff&text_color=ffffff&ring_color=ffffff&cache_seconds=1800" alt="CatEacc GitHub Stats" />
+  <img src="./stats_card.svg" alt="CatEacc GitHub Stats" />
 </p>
