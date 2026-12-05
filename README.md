@@ -1,5 +1,5 @@
-<p align="center">
-  <img src="./header_banner.svg" alt="CatEacc Banner" width="100%" />
+<p align="left">
+  <img src="./stats_card.svg" alt="CatEacc GitHub Stats" />
 </p>
 
 <p align="left">
@@ -34,8 +34,4 @@
 - **Telegram 频道**：[https://t.me/CatCryptoMaster](https://t.me/CatCryptoMaster)
 - **Telegram 交流群**：[https://t.me/loorigroup](https://t.me/loorigroup)
 
----
 
-<p align="left">
-  <img src="./stats_card.svg" alt="CatEacc GitHub Stats" />
-</p>
