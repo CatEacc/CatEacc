@@ -91,21 +91,17 @@ def render_svg(stars: int, commits: int, prs: int, issues: int) -> str:
       <rect x="0.75" y="0.75" width="578.5" height="213.5" rx="14" />
     </clipPath>
     <linearGradient id="border-grad" x1="0" y1="0" x2="580" y2="215" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#00f5d4" stop-opacity="0.75" />
-      <stop offset="35%" stop-color="#9b5de5" stop-opacity="0.7" />
-      <stop offset="70%" stop-color="#f15bb5" stop-opacity="0.8" />
-      <stop offset="100%" stop-color="#ff9f1c" stop-opacity="0.7" />
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.34" />
+      <stop offset="50%" stop-color="#a1a1aa" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.26" />
     </linearGradient>
     <linearGradient id="title-grad" x1="26" y1="0" x2="260" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#00f5d4" />
-      <stop offset="35%" stop-color="#00bbf9" />
-      <stop offset="70%" stop-color="#f15bb5" />
-      <stop offset="100%" stop-color="#ff9f1c" />
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.75" />
+      <stop offset="100%" stop-color="#71717a" stop-opacity="0.15" />
     </linearGradient>
     <linearGradient id="ring-grad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#00f5d4" />
-      <stop offset="50%" stop-color="#f15bb5" />
-      <stop offset="100%" stop-color="#ff9f1c" />
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#71717a" />
     </linearGradient>
     <linearGradient id="left-fade" x1="355" y1="0" x2="455" y2="0" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#05070b" stop-opacity="1" />
@@ -113,7 +109,7 @@ def render_svg(stars: int, commits: int, prs: int, issues: int) -> str:
       <stop offset="100%" stop-color="#05070b" stop-opacity="0" />
     </linearGradient>
     <radialGradient id="ambient-glow" cx="15%" cy="15%" r="60%">
-      <stop offset="0%" stop-color="#9b5de5" stop-opacity="0.16" />
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.08" />
       <stop offset="100%" stop-color="#05070b" stop-opacity="0" />
     </radialGradient>
   </defs>
@@ -129,24 +125,24 @@ def render_svg(stars: int, commits: int, prs: int, issues: int) -> str:
     <rect x="28" y="53" width="215" height="2" rx="1" fill="url(#title-grad)" />
 
     <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13.5">
-      <path d="M36 74.5l1.9 3.85 4.25.62-3.07 3 .72 4.23L36 84.2l-3.8 2 .72-4.23-3.07-3 4.25-.62L36 74.5z" stroke="#00f5d4" stroke-width="1.35" stroke-linejoin="round" fill="none"/>
+      <path d="M36 74.5l1.9 3.85 4.25.62-3.07 3 .72 4.23L36 84.2l-3.8 2 .72-4.23-3.07-3 4.25-.62L36 74.5z" stroke="#d4d4d8" stroke-width="1.35" stroke-linejoin="round" fill="none"/>
       <text x="51" y="85" fill="#cbd5e1" font-weight="500">Total Stars Earned:</text>
       <text x="235" y="85" fill="#ffffff" font-weight="700" text-anchor="end">{fmt_num(stars)}</text>
 
-      <circle cx="36" cy="110" r="5.5" stroke="#00bbf9" stroke-width="1.35" fill="none"/>
-      <path d="M36 107.2v3l2 1.2" stroke="#00bbf9" stroke-width="1.35" stroke-linecap="round"/>
+      <circle cx="36" cy="110" r="5.5" stroke="#d4d4d8" stroke-width="1.35" fill="none"/>
+      <path d="M36 107.2v3l2 1.2" stroke="#d4d4d8" stroke-width="1.35" stroke-linecap="round"/>
       <text x="51" y="114.5" fill="#cbd5e1" font-weight="500">Total Commits:</text>
       <text x="235" y="114.5" fill="#ffffff" font-weight="700" text-anchor="end">{fmt_num(commits)}</text>
 
-      <circle cx="33.5" cy="136.5" r="2" stroke="#f15bb5" stroke-width="1.35" fill="none"/>
-      <circle cx="33.5" cy="144.5" r="2" stroke="#f15bb5" stroke-width="1.35" fill="none"/>
-      <circle cx="39.5" cy="144.5" r="2" stroke="#f15bb5" stroke-width="1.35" fill="none"/>
-      <path d="M33.5 138.5v4M39.5 142.5v-3.5a2 2 0 00-2-2h-1.5" stroke="#f15bb5" stroke-width="1.35" stroke-linecap="round"/>
+      <circle cx="33.5" cy="136.5" r="2" stroke="#d4d4d8" stroke-width="1.35" fill="none"/>
+      <circle cx="33.5" cy="144.5" r="2" stroke="#d4d4d8" stroke-width="1.35" fill="none"/>
+      <circle cx="39.5" cy="144.5" r="2" stroke="#d4d4d8" stroke-width="1.35" fill="none"/>
+      <path d="M33.5 138.5v4M39.5 142.5v-3.5a2 2 0 00-2-2h-1.5" stroke="#d4d4d8" stroke-width="1.35" stroke-linecap="round"/>
       <text x="51" y="144" fill="#cbd5e1" font-weight="500">Total PRs:</text>
       <text x="235" y="144" fill="#ffffff" font-weight="700" text-anchor="end">{fmt_num(prs)}</text>
 
-      <circle cx="36" cy="169" r="5.5" stroke="#ff9f1c" stroke-width="1.35" fill="none"/>
-      <path d="M36 166.3v3M36 171.7h.01" stroke="#ff9f1c" stroke-width="1.5" stroke-linecap="round"/>
+      <circle cx="36" cy="169" r="5.5" stroke="#d4d4d8" stroke-width="1.35" fill="none"/>
+      <path d="M36 166.3v3M36 171.7h.01" stroke="#d4d4d8" stroke-width="1.5" stroke-linecap="round"/>
       <text x="51" y="173.5" fill="#cbd5e1" font-weight="500">Total Issues:</text>
       <text x="235" y="173.5" fill="#ffffff" font-weight="700" text-anchor="end">{fmt_num(issues)}</text>
     </g>
