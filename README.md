@@ -27,7 +27,7 @@
 | **[vps-ip-check](https://github.com/CatEacc/vps-ip-check)** | 多库客观出口体检（IPinfo/IP2Location/RDAP/DoH PTR）、中转 VPS（3x-ui / Xray / sing-box）漏流审计、Claude OTLP/Datadog 遥测审计与旧号缓存备份清理、多端防漏规则生成（含 Windows PowerShell 版） | 已发布 |
 | **[vps-clash-runbook](https://github.com/CatEacc/vps-clash-runbook)** | Mihomo / Clash Verge Rev 零泄露 Fake-IP DNS 配置、官方 `mrs` 规则集、`clash.sh` 一键生成与 `override.js` 链式家宽分流覆写 | 已发布 |
 | **[vps-linux-tuning](https://github.com/CatEacc/vps-linux-tuning)** | 纯 Linux 底层内核与内存调优一键脚本：BBR + fq 自动开启、512M 防 OOM 分档缓冲、Journald 限容、默认封出站 TCP 25、独立 REALITY SNI 体检 / 禁用 BT 子脚本与一键无损回滚 | 已发布 |
-| **[android-remote](https://github.com/CatEacc/android-remote)** | 零第三方依赖 Android 远程操控与 AI MCP 平台（`v1.0.0`）：60 FPS 硬件 H.264 投屏、原生扫码无线配对、48kHz 立体声音频转发、仅息屏防偷窥、真实彩色图标应用抽屉、10 个 AI MCP 工具（含 `dump_ui_tree` 控件树定位）与自建 VPS 加密中继 | 已发布 |
+| **[android-remote](https://github.com/CatEacc/android-remote)** | 零第三方依赖 Android 60 FPS 远控与 AI Phone-Use MCP 平台（`v1.0.0`，提供 Windows/Linux 一键脚本与 40 KB 主控/被控二合一 APK）：硬件 H.264 三档码率、原生扫码无线配对、48kHz 音频转发、仅息屏防偷窥、真实彩色图标应用抽屉、10 个 AI MCP 工具（[MCP 教程](https://github.com/CatEacc/android-remote/blob/main/docs/MCP_GUIDE.md)）与 Tailscale / VPS 加密中继（[跨网教程](https://github.com/CatEacc/android-remote/blob/main/docs/VPS_RELAY_GUIDE.md)） | 已发布 |
 
 ---
 
