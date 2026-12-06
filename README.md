@@ -6,6 +6,7 @@
   <img src="https://komarev.com/ghpvc/?username=CatEacc&label=Profile%20views&color=0e75b6&style=flat-square" alt="Profile views" />
   <a href="https://t.me/CatCryptoMaster"><img src="https://img.shields.io/badge/Telegram-%E9%A2%91%E9%81%93-26A5E4?style=flat-square&logo=telegram" alt="TG Channel" /></a>
   <a href="https://t.me/loorigroup"><img src="https://img.shields.io/badge/Telegram-%E4%BA%A4%E6%B5%81%E7%BE%A4-26A5E4?style=flat-square&logo=telegram" alt="TG Group" /></a>
+  <a href="https://cateacc.github.io/"><img src="https://img.shields.io/badge/Portal-cateacc.github.io-18181b?style=flat-square" alt="Portal" /></a>
 </p>
 
 # Hi, I'm 猫e/acc (CatEacc)
@@ -31,6 +32,7 @@
 
 ### 交流与频道
 
+- **开源脚本门户**：[https://cateacc.github.io/](https://cateacc.github.io/)
 - **Telegram 频道**：[https://t.me/CatCryptoMaster](https://t.me/CatCryptoMaster)
 - **Telegram 交流群**：[https://t.me/loorigroup](https://t.me/loorigroup)
 
