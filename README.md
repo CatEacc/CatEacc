@@ -18,21 +18,22 @@
 
 ---
 
-### 开源项目导航
+### 开源项目导航 / Open-Source Suite
 
-| 项目 | 定位与核心特性 | 状态 |
+| 项目 | 定位与核心特性 | 文档 |
 | :--- | :--- | :---: |
-| **[vps-xray-runbook](https://github.com/CatEacc/vps-xray-runbook)** | Xray 生产级一键脚本与底层内核调优（`v1.3.4`）：`setup.sh`（3x-ui v3.12 面板版）& `pure.sh`（~25MB 无面板纯 JSON + 无交互一行模式），原生支持 **VLESS Encryption 后量子零 TLS 加密（ML-KEM-768 / X25519）**、同端口多客户、住宅代理分流、每日 REALITY SNI 巡检看板、Argo 救活、WARP 解锁、自有域名 ACME HTTPS 订阅与封 TCP 25（[纯小白图文保姆教程](https://github.com/CatEacc/vps-xray-runbook/blob/main/BEGINNER_GUIDE.md)） | 已发布 |
-| **[vps-singbox-runbook](https://github.com/CatEacc/vps-singbox-runbook)** | sing-box v1.14.7 零弃用语法无面板极简一键脚本（`v1.2.4`，~20MB 内存，支持无交互一行模式）：直连节点 / 家宽落地部署、同端口多客户、住宅代理分流、REALITY / CF 优选 / Hy2 火蜥蜴混淆、Argo 救活、WARP 解锁与自有域名 HTTPS 订阅（[256M NAT 图文教程](https://github.com/CatEacc/vps-singbox-runbook/blob/main/BEGINNER_GUIDE.md)） | 已发布 |
-| **[vps-ip-check](https://github.com/CatEacc/vps-ip-check)** | 多库客观出口体检（IPinfo/IP2Location/RDAP/DoH PTR）、中转 VPS（3x-ui / Xray / sing-box）漏流审计、Claude OTLP/Datadog 遥测审计与旧号缓存备份清理、多端防漏规则生成（含 Windows PowerShell 版） | 已发布 |
-| **[vps-clash-runbook](https://github.com/CatEacc/vps-clash-runbook)** | Mihomo / Clash Verge Rev 零泄露 Fake-IP DNS 配置、官方 `mrs` 规则集、`clash.sh` 一键生成与 `override.js` 链式家宽分流覆写 | 已发布 |
-| **[vps-linux-tuning](https://github.com/CatEacc/vps-linux-tuning)** | 纯 Linux 底层内核与内存调优一键脚本：BBR + fq 自动开启、512M 防 OOM 分档缓冲、Journald 限容、默认封出站 TCP 25、独立 REALITY SNI 体检 / 禁用 BT 子脚本与一键无损回滚 | 已发布 |
-| **[android-remote](https://github.com/CatEacc/android-remote)** | 零依赖开源双向 60 FPS 远控与 AI Phone-Use MCP 平台（`v1.0.0`）：原生 Windows `AR远控.exe`、NVENC 手机 60 FPS 控电脑（虚拟鼠标 / 三栏电脑键盘 / 双向文件互传 / 静音锁屏）、电脑 60 FPS 控安卓（原画 / 48kHz 音频 / 熄屏控）、369 KB 工业双主题 APK（应用内一键更新）、BYO 永久隧道、10 个 AI MCP 工具（[MCP 教程](https://github.com/CatEacc/android-remote/blob/main/docs/MCP_GUIDE.md)）与加密中继（[跨网教程](https://github.com/CatEacc/android-remote/blob/main/docs/VPS_RELAY_GUIDE.md)） | 已发布 |
+| **[vps-xray-runbook](https://github.com/CatEacc/vps-xray-runbook)** | Xray 生产级一键脚本与底层内核调优：`setup.sh`（3x-ui v3.12 面板版）& `pure.sh`（~25MB 无面板纯 JSON + 无交互一行模式），原生支持 **VLESS Encryption 后量子零 TLS 加密（ML-KEM-768 / X25519）**、同端口多客户、住宅代理分流、每日 REALITY SNI 巡检看板、Argo 救活、WARP 解锁、自有域名 ACME HTTPS 订阅与封 TCP 25（[纯小白图文保姆教程](https://github.com/CatEacc/vps-xray-runbook/blob/main/BEGINNER_GUIDE.md)） | [中文](https://github.com/CatEacc/vps-xray-runbook) / [EN](https://github.com/CatEacc/vps-xray-runbook/blob/main/README_EN.md) |
+| **[vps-singbox-runbook](https://github.com/CatEacc/vps-singbox-runbook)** | sing-box v1.14.8 零弃用语法无面板极简一键脚本（~20MB 内存，支持无交互一行模式）：直连节点 / 家宽落地部署、同端口多客户、住宅代理分流、REALITY / CF 优选 / Hy2 火蜥蜴混淆、Argo 救活、WARP 解锁与自有域名 HTTPS 订阅（[256M NAT 图文教程](https://github.com/CatEacc/vps-singbox-runbook/blob/main/BEGINNER_GUIDE.md)） | [中文](https://github.com/CatEacc/vps-singbox-runbook) / [EN](https://github.com/CatEacc/vps-singbox-runbook/blob/main/README_EN.md) |
+| **[vps-ip-check](https://github.com/CatEacc/vps-ip-check)** | 多库客观出口体检（IPinfo/IP2Location/RDAP/DoH PTR）、中转 VPS（3x-ui / Xray / sing-box）漏流审计、Claude OTLP/Datadog 遥测审计与旧号缓存备份清理、多端防漏规则生成（含 Windows PowerShell 版） | [中文](https://github.com/CatEacc/vps-ip-check) / [EN](https://github.com/CatEacc/vps-ip-check/blob/main/README_EN.md) |
+| **[vps-clash-runbook](https://github.com/CatEacc/vps-clash-runbook)** | Mihomo / Clash Verge Rev 零泄露 Fake-IP DNS 配置、官方 `mrs` 规则集、`clash.sh` 一键生成与 `override.js` 链式家宽分流覆写 | [中文](https://github.com/CatEacc/vps-clash-runbook) / [EN](https://github.com/CatEacc/vps-clash-runbook/blob/main/README_EN.md) |
+| **[vps-linux-tuning](https://github.com/CatEacc/vps-linux-tuning)** | 纯 Linux 底层内核与内存调优一键脚本：BBR + fq 自动开启、512M 防 OOM 分档缓冲、Journald 限容、默认封出站 TCP 25、独立 REALITY SNI 体检 / 禁用 BT 子脚本与一键无损回滚 | [中文](https://github.com/CatEacc/vps-linux-tuning) / [EN](https://github.com/CatEacc/vps-linux-tuning/blob/main/README_EN.md) |
+| **[android-remote](https://github.com/CatEacc/android-remote)** | 零依赖开源双向 60 FPS 远控与 AI Phone-Use MCP 平台：原生 Windows `AR远控.exe`、NVENC 手机 60 FPS 控电脑（虚拟鼠标 / 三栏电脑键盘 / 双向文件互传 / 静音锁屏）、电脑 60 FPS 控安卓（原画 / 48kHz 音频 / 熄屏控）、369 KB 工业双主题 APK（应用内一键更新）、BYO 永久隧道、10 个 AI MCP 工具（[MCP 教程](https://github.com/CatEacc/android-remote/blob/main/docs/MCP_GUIDE.md)）与加密中继（[跨网教程](https://github.com/CatEacc/android-remote/blob/main/docs/VPS_RELAY_GUIDE.md)） | [中文](https://github.com/CatEacc/android-remote) |
 
 ---
 
-### 交流与频道
+### 交流与频道 / Links
 
-- **开源脚本门户**：[https://cateacc.github.io/](https://cateacc.github.io/)
+- **开源脚本门户**：[https://cateacc.github.io/](https://cateacc.github.io/) · [VPS 小白百科](https://cateacc.github.io/guide.html)
+- **每日 REALITY SNI 巡检看板**：[SNI_STATUS.md](https://github.com/CatEacc/vps-xray-runbook/blob/main/SNI_STATUS.md)
 - **Telegram 频道**：[https://t.me/CatCryptoMaster](https://t.me/CatCryptoMaster)
 - **Telegram 交流群**：[https://t.me/loorigroup](https://t.me/loorigroup)
