@@ -37,3 +37,13 @@
 - **每日 48 站非 CF 优选 SNI 巡检看板**：[SNI_STATUS.md](https://github.com/CatEacc/vps-xray-runbook/blob/main/SNI_STATUS.md)
 - **Telegram 频道**：[https://t.me/CatCryptoMaster](https://t.me/CatCryptoMaster)
 - **Telegram 交流群**：[https://t.me/loorigroup](https://t.me/loorigroup)
+
+---
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CatEacc/CatEacc/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CatEacc/CatEacc/output/github-contribution-grid-snake.svg" />
+    <img alt="CatEacc contribution snake" src="https://raw.githubusercontent.com/CatEacc/CatEacc/output/github-contribution-grid-snake-dark.svg" />
+  </picture>
+</p>
