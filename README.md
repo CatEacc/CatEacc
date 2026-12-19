@@ -4,6 +4,7 @@
 
 <p align="left">
   <img src="https://komarev.com/ghpvc/?username=CatEacc&label=Profile%20views&color=0e75b6&style=flat-square" alt="Profile views" />
+  <a href="https://t.me/yuanshenSHBot"><img src="https://img.shields.io/badge/%E5%8E%9F%E7%94%9F%E5%AE%B6%E5%AE%BD%E5%92%A8%E8%AF%A2-%40yuanshenSHBot-10b981?style=flat-square&logo=telegram&logoColor=white" alt="Support Bot" /></a>
   <a href="https://t.me/CatCryptoMaster"><img src="https://img.shields.io/badge/Telegram-%E9%A2%91%E9%81%93-26A5E4?style=flat-square&logo=telegram" alt="TG Channel" /></a>
   <a href="https://t.me/loorigroup"><img src="https://img.shields.io/badge/Telegram-%E4%BA%A4%E6%B5%81%E7%BE%A4-26A5E4?style=flat-square&logo=telegram" alt="TG Group" /></a>
   <a href="https://cateacc.github.io/"><img src="https://img.shields.io/badge/Portal-cateacc.github.io-18181b?style=flat-square" alt="Portal" /></a>
@@ -31,9 +32,20 @@
 
 ---
 
+### 原生双 ISP 住宅家宽（LooriHost 自营）
+
+不想自己折腾选机房 + 搭中转 + 验家宽纯净度？提供开箱即用的纯正双 ISP 住宅静态线路：
+- **可选落地**：美国 **ATT / Verizon**、台湾 **HiNet** 原生双 ISP 家宽
+- **传输架构**：搭配 **DMIT CN2 GIA** 双线主备中转，晚高峰低丢包，支持小火箭 / Clash / v2rayN 一键导入，附赠四端 AI 防漏分流规则
+- **适用场景**：Claude / ChatGPT / TikTok / 跨境业务防风控，**合租 / 独享按需定制，私信客服看实测与报价**
+- **咨询入口**：私信客服 [**`@yuanshenSHBot`**](https://t.me/yuanshenSHBot) ｜ TG 频道 [**`@CatCryptoMaster`**](https://t.me/CatCryptoMaster) ｜ 交流群 [**`@loorigroup`**](https://t.me/loorigroup)
+
+---
+
 ### 交流与频道 / Links
 
 - **开源脚本门户**：[https://cateacc.github.io/](https://cateacc.github.io/) · [100 分网络防泄漏在线自检](https://cateacc.github.io/check.html)
 - **每日 48 站非 CF 优选 SNI 巡检看板**：[SNI_STATUS.md](https://github.com/CatEacc/vps-xray-runbook/blob/main/SNI_STATUS.md)
+- **原生家宽咨询与售后**：[https://t.me/yuanshenSHBot](https://t.me/yuanshenSHBot)
 - **Telegram 频道**：[https://t.me/CatCryptoMaster](https://t.me/CatCryptoMaster)
 - **Telegram 交流群**：[https://t.me/loorigroup](https://t.me/loorigroup)
