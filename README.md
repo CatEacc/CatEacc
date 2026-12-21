@@ -19,4 +19,5 @@
 
 - **开源门户与在线自检**：[cateacc.github.io](https://cateacc.github.io/) · [30 秒上手指南](https://cateacc.github.io/start.html) · [100 分防漏在线自检](https://cateacc.github.io/check.html) · [48 站非 CF SNI 看板](https://github.com/CatEacc/vps-xray-runbook/blob/main/SNI_STATUS.md)
 - **原生双 ISP 家宽（LooriHost 自营）**：美国 **ATT / Verizon**、台湾 **HiNet** 住宅落地 + **DMIT CN2 GIA** 双线中转，合租 / 独享按需定制，私信客服 [`@yuanshenSHBot`](https://t.me/yuanshenSHBot) 看实测与报价
+- **自建机房推荐（含 AFF 官网同价）**：[搬瓦工 BandwagonHost（优惠码 `BWHCGLUKKB` 立减 6.77%）](https://bandwagonhost.com/aff.php?aff=86554) · [DMIT 美西 / 亚太三网优化](https://www.dmit.io/aff.php?aff=27495)
 - **交流与频道**：[TG 频道 `@CatCryptoMaster`](https://t.me/CatCryptoMaster) · [交流群 `@loorigroup`](https://t.me/loorigroup)
