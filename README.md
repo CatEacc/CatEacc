@@ -29,6 +29,6 @@
 | [**vps-xray-runbook**](https://github.com/CatEacc/vps-xray-runbook) | 买完海外 VPS 一键搭节点（25MB 无面板纯原生 / 3x-ui 面板双路线，支持后量子与 48 站优选 SNI） |
 | [**vps-singbox-runbook**](https://github.com/CatEacc/vps-singbox-runbook) | 256M 小鸡专用 sing-box v1.14+ 极简一键脚本（~20MB 内存，VLESS-REALITY / Hysteria 2） |
 | [**vps-ip-check**](https://github.com/CatEacc/vps-ip-check) | 6 库交叉验真家宽 IP + 本机防漏体检 + v2rayN / 小火箭 / Clash 四端防封分流规则 |
-| [**ZeroLeak**](https://github.com/CatEacc/ZeroLeak) | Claude / ChatGPT / Codex 零泄露防封隔离沙箱（70KB 单文件 EXE + Docker 物理断网锁） |
+| [**ZeroLeak**](https://github.com/CatEacc/ZeroLeak) | Claude / ChatGPT / Codex 零泄露防封隔离沙箱（108KB 免 Docker 单文件 EXE + Docker 轻量浏览器 / 全能 Linux 桌面物理断网锁，内置官方 Claude Desktop 与 Claude Code） |
 | [**vps-clash-runbook**](https://github.com/CatEacc/vps-clash-runbook) | Clash / Mihomo 零 DNS 泄露配置与官方 `.mrs` 规则模板，支持前置中转 + 家宽链式代理 |
 | [**vps-linux-tuning**](https://github.com/CatEacc/vps-linux-tuning) | 10 秒 Linux VPS 内核调优（BBR + fq / 分档防 OOM / 默认封禁 TCP 25 / 支持一键回滚） |
