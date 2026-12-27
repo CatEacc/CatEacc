@@ -13,9 +13,9 @@
 # Hi, I'm 猫e/acc (CatEacc)
 
 > 猫e的技术 & 生活日记 · 农村人喜欢去城里玩
-> 深耕底层网络与极致性能：VPS、软路由、Homelab 爱好者
-> 专注纯正双 ISP 住宅 VPS 静态本地画像
-> **只相信延迟与吞吐量的数据，拒绝机房风控与 IP 漂移。**
+> 折腾底层网络与服务器性能：VPS、软路由、Homelab 爱好者
+> 专注双 ISP 住宅 VPS 静态本地画像
+> **看实测延迟和吞吐数据说话，少踩机房风控和 IP 漂移的坑。**
 
 - **开源门户与在线自检**：[cateacc.github.io](https://cateacc.github.io/) · [30 秒上手指南](https://cateacc.github.io/start.html) · [100 分防漏在线自检](https://cateacc.github.io/check.html) · [48 站非 CF SNI 看板](https://github.com/CatEacc/vps-xray-runbook/blob/main/SNI_STATUS.md)
 - **原生双 ISP 家宽（LooriHost 自营）**：美国 **ATT / Verizon**、台湾 **HiNet** 住宅落地 + **DMIT CN2 GIA** 双线中转，合租 / 独享按需定制，私信客服 [`@yuanshenSHBot`](https://t.me/yuanshenSHBot) 看实测与报价
@@ -29,6 +29,6 @@
 | [**vps-xray-runbook**](https://github.com/CatEacc/vps-xray-runbook) | 买完海外 VPS 一键搭节点（25MB 无面板纯原生 / 3x-ui 面板双路线，支持后量子与 48 站优选 SNI） |
 | [**vps-singbox-runbook**](https://github.com/CatEacc/vps-singbox-runbook) | 256M 小鸡专用 sing-box v1.14+ 极简一键脚本（~20MB 内存，VLESS-REALITY / Hysteria 2） |
 | [**vps-ip-check**](https://github.com/CatEacc/vps-ip-check) | 6 库交叉验真家宽 IP + 本机防漏体检 + v2rayN / 小火箭 / Clash 四端防封分流规则 |
-| [**ZeroLeak**](https://github.com/CatEacc/ZeroLeak) | Claude / ChatGPT / Codex 零泄露防封隔离沙箱（108KB 免 Docker 单文件 EXE + Docker 轻量浏览器 / 全能 Linux 桌面物理断网锁，内置官方 Claude Desktop 与 Claude Code） |
+| [**ZeroLeak**](https://github.com/CatEacc/ZeroLeak) | Claude / ChatGPT / Codex 隔离沙箱（108KB 免 Docker 单文件 EXE，另带物理断网锁的 Docker 浏览器和 Linux 桌面，内置官方 Claude Desktop 与 Claude Code） |
 | [**vps-clash-runbook**](https://github.com/CatEacc/vps-clash-runbook) | Clash / Mihomo 零 DNS 泄露配置与官方 `.mrs` 规则模板，支持前置中转 + 家宽链式代理 |
 | [**vps-linux-tuning**](https://github.com/CatEacc/vps-linux-tuning) | 10 秒 Linux VPS 内核调优（BBR + fq / 分档防 OOM / 默认封禁 TCP 25 / 支持一键回滚） |
