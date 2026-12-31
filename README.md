@@ -10,12 +10,10 @@
   <a href="https://cateacc.github.io/"><img src="https://img.shields.io/badge/Portal-cateacc.github.io-18181b?style=flat-square" alt="Portal" /></a>
 </p>
 
-# Hi, I'm 猫e/acc (CatEacc)
+### Hi👋，我是 猫e/acc (CatEacc)，也可以称呼为猫猫🐈。
 
-> 猫猫的技术 & 生活日记 · 农村人喜欢去城里玩
-> 折腾底层网络与服务器性能：VPS、软路由、Homelab 爱好者
-> 专注双 ISP 住宅 VPS 静态本地画像
-> **看实测延迟和吞吐数据说话，少踩机房风控和 IP 漂移的坑。**
+> 猫猫的技术 & 生活日记 · 农村人喜欢去城里玩。
+> VPS、软路由、Homelab 爱好者 爱折腾 Linux 调优、代理脚本与双 ISP 家宽，仓库全部明文开源。
 
 - **开源门户与在线自检**：[cateacc.github.io](https://cateacc.github.io/) · [日常碎碎念](https://cateacc.github.io/notes/) · [30 秒上手指南](https://cateacc.github.io/start.html) · [100 分防漏在线自检](https://cateacc.github.io/check.html) · [48 站非 CF SNI 看板](https://github.com/CatEacc/vps-xray-runbook/blob/main/SNI_STATUS.md)
 - **原生双 ISP 家宽（LooriHost 自营）**：美国 **ATT / Verizon**、台湾 **HiNet** 住宅落地 + **DMIT CN2 GIA** 双线中转，合租 / 独享按需定制，私信客服 [`@yuanshenSHBot`](https://t.me/yuanshenSHBot) 看实测与报价
